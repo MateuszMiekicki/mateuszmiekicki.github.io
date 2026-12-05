@@ -1,6 +1,6 @@
 ---
 title: Skróty z architektury oprogramowania
-date: 2026-12-05 15:00:00 +0100
+date: 2026-12-05 14:00:00 +0100
 categories: [Architektura]
 tags: [rozproszone-systemy, niezawodność, wzorce]
 ---
