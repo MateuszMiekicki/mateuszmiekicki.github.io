@@ -2,11 +2,11 @@
 title: Skróty z architektury oprogramowania
 date: 2026-12-05 14:00:00 +0100
 categories: [architecture]
-tags: [distributed-systems, reliability, patterns]
+tags: [polish, distributed-systems, reliability, patterns]
 language: pl
 ---
 
-<p><strong>Język:</strong> Polski</p>
+
 
 Skróty pojawiają się w rozmowach o architekturze bardzo szybko. Działają najlepiej wtedy, gdy oznaczają konkretny problem lub kompromis, a nie tylko nazwę technologii. Poniższy słownik obejmuje najważniejsze pojęcia związane ze spójnością, komunikacją, niezawodnością i projektowaniem systemów.
 
