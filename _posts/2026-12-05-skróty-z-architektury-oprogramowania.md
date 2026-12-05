@@ -1,7 +1,7 @@
 ---
 title: Skróty z architektury oprogramowania
 date: 2026-12-05 14:00:00 +0100
-categories: [architecture]
+categories: [architecture, base]
 tags: [polish, distributed-systems, reliability, patterns]
 language: pl
 ---
